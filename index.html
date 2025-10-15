@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MySong — Inicio</title>
+
+  <!-- Tailwind vía CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- CSS básico propio -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="min-h-dvh bg-slate-50 text-slate-800">
+  <header class="bg-white border-b">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-lg">🎧 MySong</a>
+      <nav class="flex items-center gap-4">
+        <a href="canciones.html" class="hover:underline">Canciones</a>
+        <a id="linkLogin" href="login.html" class="px-3 py-1.5 rounded bg-slate-900 text-white">Iniciar sesión</a>
+        <button id="btnLogout" class="hidden px-3 py-1.5 rounded border">Cerrar sesión</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 py-10">
+    <section class="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h1 class="text-3xl md:text-4xl font-bold leading-tight">
+          Comparte y descubre <span class="text-slate-900">opiniones</span> sobre tus canciones favoritas
+        </h1>
+        <p class="mt-4 text-slate-600">
+          Este es un demo para PP1: HTML + CSS + JS (sin backend). Mostramos cards de canciones,
+          login básico con datos en un arreglo y guardado de sesión en <code>localStorage</code>.
+        </p>
+
+        <div class="mt-6 flex gap-3">
+          <a href="canciones.html" class="px-4 py-2 rounded bg-slate-900 text-white">Ver canciones</a>
+          <a href="login.html" class="px-4 py-2 rounded border">Ingresar</a>
+        </div>
+
+        <p id="estadoUsuario" class="mt-3 text-sm text-slate-500"></p>
+      </div>
+
+      <img src="assets/img/portada_demo.jpg" alt="Ilustración de música"
+           class="rounded-xl shadow-md">
+    </section>
+  </main>
+
+  <footer class="border-t">
+    <div class="max-w-5xl mx-auto px-4 py-6 text-sm text-slate-500">
+      Demo · PP1 Desarrollo Web Inicial
+    </div>
+  </footer>
+
+  <script src="js/auth.js"></script>
+  <script src="js/inicio.js"></script>
+</body>
+</html>
